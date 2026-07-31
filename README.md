@@ -13,7 +13,7 @@ Interested in AI, cloud, and tech content creation
 - Frameworks: Flask, React, n8n  
 - AI/ML: TensorFlow, PyTorch, scikit-learn, spaCy  
 - Automation: VBA, Web Scraping, Workflow Orchestration  
-- Others: Git, GitHub, Power BI  
+- Others: Git, GitHub  
 
 ---
 
