@@ -26,8 +26,11 @@ Interested in AI, cloud, and tech content creation
 ---
 
 ## Activity
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=IvyGrey22&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IvyGrey22&layout=compact&theme=radical)
+![Commits this year](https://img.shields.io/badge/Commits-157-green?style=for-the-badge)
+![Repositories](https://img.shields.io/badge/Repos-29-blue?style=for-the-badge)
+![Stars](https://img.shields.io/badge/Stars-10-yellow?style=for-the-badge)
+![Forks](https://img.shields.io/badge/Forks-5-lightgrey?style=for-the-badge)
+
 
 ---
 
