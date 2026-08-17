@@ -1,4 +1,4 @@
-[![IvyGrey22's animated GitSkins profile](https://www.gitskins.com/api/section/hero?username=IvyGrey22&theme=neon&style=aura)](https://www.gitskins.com/showcase/IvyGrey22?skin=studio&avatar=gitskins)
+
 
 # Hello, I'm Ivette
 She/Her  
