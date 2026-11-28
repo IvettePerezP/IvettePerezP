@@ -1,53 +1,46 @@
+<h1 align="center">Hola, soy Ivette Pérez</h1>
+<p align="center"><b>Desarrolladora de software · Python, automatización e integraciones</b><br>
+Ingeniera en Mecatrónica · Estudiante de la Licenciatura en TIC · Coatzacoalcos, Veracruz, México</p>
 
-
-# Hello, I'm Ivette
-She/Her  
-
-🎓 Mechatronics Engineer | ICT Student  
-💻 Aspiring junior developer and passionate about automation  
-📚 Interested in AI, cloud, and tech content creation  
-
----
-
-## 🚀 Technologies & Tools
-- **Languages:** Python, JavaScript, C++  
-- **Frameworks:** Flask, React, n8n  
-- **AI/ML:** TensorFlow, PyTorch, scikit-learn, spaCy  
-- **Automation:** VBA, Web Scraping, Workflow Orchestration  
-- **Others:** Git, GitHub  
+<p align="center">
+  <a href="https://ivygrey22.github.io"><img src="https://img.shields.io/badge/Portafolio-ivygrey22.github.io-c6f24e?style=for-the-badge&labelColor=0f081e" alt="Portafolio"></a>
+  <a href="https://www.linkedin.com/in/ivetteperez1/"><img src="https://img.shields.io/badge/LinkedIn-ivetteperez1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ivetteperez2200@gmail.com"><img src="https://img.shields.io/badge/Correo-ivetteperez2200%40gmail.com-ff7a66?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+</p>
 
 ---
 
-## 🌟 Featured Projects
-- [LinkedIn Automation](#) – Workflow to optimize job search and networking (in progress)  
-- [CRM Chatbot](#) – Intelligent bot for customer management (in progress)  
-- [DeepSurvey AI](#) – NLP-based survey analysis and visualization (in progress)  
-- [CV Optimization with AI](https://github.com/IvyGrey22/Optimizacion-de-CV-con-IA) – Academic project aligned with GitHub repositories  
+Construyo automatizaciones y aplicaciones con Python que quitan trabajo manual: bots de WhatsApp con IA, flujos en n8n y aplicaciones web para negocios reales. Vengo de la mecatrónica, así que primero entiendo el problema y después elijo la herramienta.
+
+**Busco trabajo remoto como desarrolladora de software.**
+
+<sub>🇺🇸 Software developer from Mexico (Python, n8n, WhatsApp Cloud API, Gemini). Mechatronics engineer, English B2. Open to remote roles.</sub>
+
+## Proyectos destacados
+
+| Proyecto | Qué resuelve | Stack |
+|---|---|---|
+| [**CRM de WhatsApp con IA**](https://github.com/IvyGrey22/whatsapp-crm-ia) | Una carnicería atiende, toma pedidos y publica ofertas por WhatsApp y Facebook. Avisa al dueño cuando llega un pedido y difunde en lotes de 20 solo a contactos con opt-in. | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
+| [**CV Optimizer**](https://github.com/IvyGrey22/Optimizacion-de-CV-con-IA) | Proyecto de titulación: audita currículums de ingeniería bajo criterios ATS y sugiere roles compatibles. | Python · Flask · spaCy · scikit-learn · Gemini |
+| **Plataforma de lotería** *(cliente, código privado)* | Venta y apartado de boletos con estados. Si un boleto apartado no se paga en una hora, se libera solo. | Webhooks · avisos al organizador |
+
+Más proyectos y detalles en el [portafolio](https://ivygrey22.github.io).
+
+## Con qué trabajo
+
+- **Lenguajes:** Python, JavaScript, HTML/CSS, C++, Bash
+- **Back-end y APIs:** Flask, APIs REST, webhooks, WhatsApp Cloud API, Twilio
+- **Automatización e IA:** n8n, Gemini API, spaCy, scikit-learn, Playwright, BeautifulSoup
+- **Front-end:** React, PWA
+- **Operación:** Git/GitHub, GitHub Actions, Linux (Ubuntu/Debian), Render, Vercel
+- **Mecatrónica:** RSLogix, LogixPro, Proteus, FluidSIM, redes LAN y CCTV
+
+## Experiencia
+
+- **Desarrolladora de software freelance** · ene. 2025 – actualidad
+- **Desarrolladora Python e IA (prácticas)** · UTSV · ene. – abr. 2026
+- **Técnica de soporte, redes e infraestructura** · Pizzana · ene. 2024 – feb. 2025
 
 ---
 
-## 📊 GitHub Activity
-![Commits this year](https://img.shields.io/badge/Commits-157-green?style=for-the-badge)
-![Repositories](https://img.shields.io/badge/Repos-29-blue?style=for-the-badge)
-![Stars](https://img.shields.io/badge/Stars-10-yellow?style=for-the-badge)
-![Forks](https://img.shields.io/badge/Forks-5-lightgrey?style=for-the-badge)
-
-![Profile Signal](https://www.gitskins.com/api/section/signal?username=IvyGrey22&theme=neon&style=aura)
-![Language Stack](https://www.gitskins.com/api/section/language?username=IvyGrey22&theme=neon&style=aura)
-
----
-
-## 🤝 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ivetteperez1/)  
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/IvyGrey22)  
-
----
-
-<!--
-**IvyGrey22/IvyGrey22** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
--->
-
-
-
-
--->
+<p align="center"><sub>¿Tu equipo pierde horas en procesos repetitivos? Escríbeme: ivetteperez2200@gmail.com</sub></p>
