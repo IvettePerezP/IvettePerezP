@@ -41,6 +41,12 @@ Más proyectos y detalles en el [portafolio](https://ivygrey22.github.io).
 - **Desarrolladora Python e IA (prácticas)** · UTSV · ene. – abr. 2026
 - **Técnica de soporte, redes e infraestructura** · Pizzana · ene. 2024 – feb. 2025
 
+## Formación
+
+- **Licenciatura en Tecnologías de la Información y Comunicación** · Universidad Nacional Rosario Castellanos (a distancia) · en curso, finaliza en 2029
+- **Ingeniería en Mecatrónica** · Universidad Tecnológica del Sureste de Veracruz · 2024 – 2026
+- **TSU en Mecatrónica, área Automatización** · Universidad Tecnológica del Sureste de Veracruz · 2021 – 2024
+
 ---
 
 <p align="center"><sub>¿Tu equipo pierde horas en procesos repetitivos? Escríbeme: ivetteperez2200@gmail.com</sub></p>
