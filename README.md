@@ -3,7 +3,7 @@
 Ingeniera en Mecatrónica · Estudiante de la Licenciatura en TIC · Coatzacoalcos, Veracruz, México</p>
 
 <p align="center">
-  <a href="https://ivygrey22.github.io"><img src="https://img.shields.io/badge/Portafolio-ivygrey22.github.io-c6f24e?style=for-the-badge&labelColor=0f081e" alt="Portafolio"></a>
+  <a href="https://ivetteperezp.github.io"><img src="https://img.shields.io/badge/Portafolio-ivetteperezp.github.io-ffd23f?style=for-the-badge&labelColor=10407a" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/ivetteperez1/"><img src="https://img.shields.io/badge/LinkedIn-ivetteperez1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ivetteperez2200@gmail.com"><img src="https://img.shields.io/badge/Correo-ivetteperez2200%40gmail.com-ff7a66?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
 </p>
@@ -20,11 +20,11 @@ Construyo automatizaciones y aplicaciones con Python que quitan trabajo manual: 
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| [**CRM de WhatsApp con IA**](https://github.com/IvyGrey22/whatsapp-crm-ia) | Una carnicería atiende, toma pedidos y publica ofertas por WhatsApp y Facebook. Avisa al dueño cuando llega un pedido y difunde en lotes de 20 solo a contactos con opt-in. | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
-| [**CV Optimizer**](https://github.com/IvyGrey22/Optimizacion-de-CV-con-IA) | Proyecto de titulación: audita currículums de ingeniería bajo criterios ATS y sugiere roles compatibles. | Python · Flask · spaCy · scikit-learn · Gemini |
+| [**CRM de WhatsApp con IA**](https://github.com/IvettePerezP/whatsapp-crm-ia) | Una carnicería atiende, toma pedidos y publica ofertas por WhatsApp y Facebook. Avisa al dueño cuando llega un pedido y difunde en lotes de 20 solo a contactos con opt-in. | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
+| [**CV Optimizer**](https://github.com/IvettePerezP/Optimizacion-de-CV-con-IA) | Proyecto de titulación: audita currículums de ingeniería bajo criterios ATS y sugiere roles compatibles. [Ver demo](https://optimizacion-de-cv-con-ia.vercel.app) | Python · Flask · spaCy · scikit-learn · Gemini |
 | **Plataforma de lotería** *(cliente, código privado)* | Venta y apartado de boletos con estados. Si un boleto apartado no se paga en una hora, se libera solo. | Webhooks · avisos al organizador |
 
-Más proyectos y detalles en el [portafolio](https://ivygrey22.github.io).
+Más proyectos y detalles en el [portafolio](https://ivetteperezp.github.io).
 
 ## Con qué trabajo
 
