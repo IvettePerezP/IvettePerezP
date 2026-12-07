@@ -19,7 +19,7 @@ Construyo automatizaciones y aplicaciones con Python que quitan trabajo manual: 
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| [**CRM de WhatsApp con IA**](https://github.com/IvettePerezP/whatsapp-crm-ia) | Una carnicería atiende, toma pedidos y publica ofertas por WhatsApp y Facebook. Avisa al dueño cuando llega un pedido y difunde en lotes de 20 solo a contactos con opt-in. | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
+| [**CRM de WhatsApp con IA**](https://github.com/IvettePerezP/whatsapp-crm-ia) | Una carnicería atiende, toma pedidos y publica ofertas por WhatsApp y Facebook. Avisa al dueño cuando llega un pedido y difunde en lotes de 20 solo a contactos con opt-in. [Probar demo](https://crm-carniceria.vercel.app) | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
 | [**MimaTuCV**](https://github.com/IvettePerezP/Optimizacion-de-CV-con-IA) | Proyecto de titulación: revisa currículums, les da un puntaje de 0 a 100 y los compara con vacantes. [Ver sitio](https://mimatucv.vercel.app) | Python · Flask · JavaScript · Gemini |
 | **Plataforma de lotería** *(cliente, código privado)* | Venta y apartado de boletos con estados. Si un boleto apartado no se paga en una hora, se libera solo. | Webhooks · avisos al organizador |
 
