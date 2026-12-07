@@ -5,7 +5,7 @@ Ingeniera en Mecatrónica · Estudiante de la Licenciatura en TIC · Coatzacoalc
 <p align="center">
   <a href="https://ivetteperezp.github.io"><img src="https://img.shields.io/badge/Portafolio-ivetteperezp.github.io-ffd23f?style=for-the-badge&labelColor=10407a" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/ivetteperez1/"><img src="https://img.shields.io/badge/LinkedIn-ivetteperez1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a
+</p>
 
 ---
 
@@ -48,5 +48,4 @@ Más proyectos y detalles en el [portafolio](https://ivetteperezp.github.io).
 
 ---
 
-<p align="center"><sub>¿Tu equipo pierde horas en procesos repetitivos? Escríbeme
-
+<p align="center"><sub>¿Tu equipo pierde horas en procesos repetitivos? Escríbeme por <a href="https://www.linkedin.com/in/ivetteperez1/">LinkedIn</a>.</sub></p>
