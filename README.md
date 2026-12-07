@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Ivette Pérez</h1>
+<h1 align="center">Hola, soy Ivette Pérez Pérez</h1>
 <p align="center"><b>Desarrolladora de software · Python, automatización e integraciones</b><br>
 Ingeniera en Mecatrónica · Estudiante de la Licenciatura en TIC · Coatzacoalcos, Veracruz, México</p>
 
