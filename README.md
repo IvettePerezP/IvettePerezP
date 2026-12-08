@@ -19,9 +19,9 @@ Construyo automatizaciones y aplicaciones con Python que quitan trabajo manual: 
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| [**CRM de WhatsApp con IA**](https://github.com/IvettePerezP/whatsapp-crm-ia) | Una carnicería atiende, toma pedidos y publica ofertas por WhatsApp y Facebook. Avisa al dueño cuando llega un pedido y difunde en lotes de 20 solo a contactos con opt-in. [Probar demo](https://crm-para-negocios.vercel.app) | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
-| [**MimaTuCV**](https://github.com/IvettePerezP/Optimizacion-de-CV-con-IA) | Proyecto de titulación: revisa currículums, les da un puntaje de 0 a 100 y los compara con vacantes. [Ver sitio](https://mimatucv.vercel.app) | Python · Flask · JavaScript · Gemini |
-| **Plataforma de lotería** *(cliente, código privado)* | Venta y apartado de boletos con estados. Si un boleto apartado no se paga en una hora, se libera solo. | Webhooks · avisos al organizador |
+| [**CRM de WhatsApp con IA**](https://github.com/IvettePerezP/whatsapp-crm-ia) | Atiende, toma pedidos y publica ofertas para una carnicería o tienda. En consultorios agenda citas y pasa las urgencias al médico. [Probar demo](https://crm-para-negocios.vercel.app) | Python · n8n · Gemini · WhatsApp Cloud API · PWA |
+| [**MimaTuCV**](https://github.com/IvettePerezP/Optimizacion-de-CV-con-IA) | Proyecto de titulación, *Análisis de Compatibilidad Semántica y Optimización de Perfiles Técnicos usando IA*. Revisa currículums, les da un puntaje de 0 a 100 y los compara con vacantes. [Ver sitio](https://mimatucv.vercel.app) | Python · Flask · JavaScript · Gemini |
+| [**Rifas en línea**](https://github.com/IvettePerezP/rifas-en-linea) | Venta y apartado de boletos para cualquier rifa: premio, cantidad y precio se cambian desde el panel. Si un apartado no se paga a tiempo, se libera solo. [Probar demo](https://ivetteperezp.github.io/rifas-en-linea/) | Python · Flask · PostgreSQL · Mercado Pago |
 
 Más proyectos y detalles en el [portafolio](https://ivetteperezp.github.io).
 
