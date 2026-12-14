@@ -3,8 +3,8 @@
 Ingeniera en Mecatrónica · Estudiante de la Licenciatura en TIC · Coatzacoalcos, Veracruz, México</p>
 
 <p align="center">
-  <a href="https://ivetteperezp.github.io"><img src="https://img.shields.io/badge/Portafolio-ivetteperezp.github.io-ffd23f?style=for-the-badge&labelColor=10407a" alt="Portafolio"></a>
-  <a href="https://www.linkedin.com/in/ivetteperez1/"><img src="https://img.shields.io/badge/LinkedIn-ivetteperez1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://ivetteperezp.github.io"><img src="https://img.shields.io/badge/Portafolio-ivetteperezp.github.io-ffd23f?style=for-the-badge&labelColor=10407a" alt="Portafolio"></a>
+<a href="https://www.linkedin.com/in/ivetteperez1/"><img src="https://img.shields.io/badge/LinkedIn-ivetteperez1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -26,6 +26,22 @@ Construyo automatizaciones y aplicaciones con Python que quitan trabajo manual: 
 Más proyectos y detalles en el [portafolio](https://ivetteperezp.github.io).
 
 ## Con qué trabajo
+
+<p align="center">
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,html,css,cpp,bash,flask,react,git,github,githubactions,linux,ubuntu,debian,vercel,sklearn,vscode&perline=9" alt="Python, JavaScript, HTML, CSS, C++, Bash, Flask, React, Git, GitHub, GitHub Actions, Linux, Ubuntu, Debian, Vercel, scikit-learn, VS Code"></a>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
+<img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API">
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio">
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy">
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright">
+<img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge" alt="BeautifulSoup">
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render">
+<img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA">
+</p>
 
 - **Lenguajes:** Python, JavaScript, HTML/CSS, C++, Bash
 - **Back-end y APIs:** Flask, APIs REST, webhooks, WhatsApp Cloud API, Twilio
