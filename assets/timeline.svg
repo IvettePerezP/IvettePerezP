@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Trayectoria de Ivette Pérez Pérez: TSU en Mecatrónica (2021–2024), soporte, redes e infraestructura en Pizzana (2024–2025), Ingeniería en Mecatrónica (2024–2026), desarrolladora de software freelance (2025–hoy), prácticas como desarrolladora Python e IA en la UTSV (2026) y Licenciatura en TIC en la UNRC (en curso, 2029).">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06101f"/><stop offset="1" stop-color="#0b2a4a"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1e3a8a"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="1200" height="440" rx="18" fill="url(#bg)"/>
+  <text x="40" y="44" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" fill="#7dd3fc" letter-spacing="2">// TRAYECTORIA</text>
+  <rect x="70" y="218" width="1060" height="4" rx="2" fill="url(#line)"/>
+  <circle cx="70" cy="220" r="5" fill="#a5f3fc">
+    <animate attributeName="cx" values="70;1130" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.25s" dur="0.5s" fill="freeze"/>
+    <line x1="110.0" y1="186" x2="110.0" y2="211" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+    <rect x="17" y="68" width="186" height="118" rx="12" fill="#0b1a30" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="110.0" y="96" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#38bdf8">2021 – 2024</text>
+    <text x="110.0" y="120" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">TSU en Mecatrónica</text>
+    <text x="110.0" y="139" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">Área Automatización</text>
+    <text x="110.0" y="158" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">UTSV</text>
+    <circle cx="110.0" cy="220" r="9" fill="#06101f" stroke="#38bdf8" stroke-width="3"/>
+    <circle cx="110.0" cy="220" r="3.5" fill="#38bdf8"/>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.5s" fill="freeze"/>
+    <line x1="306.0" y1="229" x2="306.0" y2="254" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+    <rect x="213" y="254" width="186" height="118" rx="12" fill="#0b1a30" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="306.0" y="282" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#38bdf8">ene 2024 – feb 2025</text>
+    <text x="306.0" y="306" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Soporte, redes e</text>
+    <text x="306.0" y="325" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">infraestructura · Pizzana</text>
+    <text x="306.0" y="344" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">LAN, CCTV, comandas y</text>
+    <text x="306.0" y="363" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">maquinaria industrial</text>
+    <circle cx="306.0" cy="220" r="9" fill="#06101f" stroke="#38bdf8" stroke-width="3"/>
+    <circle cx="306.0" cy="220" r="3.5" fill="#38bdf8"/>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.5s" fill="freeze"/>
+    <line x1="502.0" y1="186" x2="502.0" y2="211" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+    <rect x="409" y="68" width="186" height="118" rx="12" fill="#0b1a30" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="502.0" y="96" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#38bdf8">2024 – 2026</text>
+    <text x="502.0" y="120" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Ingeniería en</text>
+    <text x="502.0" y="139" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Mecatrónica</text>
+    <text x="502.0" y="158" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">UTSV</text>
+    <circle cx="502.0" cy="220" r="9" fill="#06101f" stroke="#38bdf8" stroke-width="3"/>
+    <circle cx="502.0" cy="220" r="3.5" fill="#38bdf8"/>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.30s" dur="0.5s" fill="freeze"/>
+    <line x1="698.0" y1="229" x2="698.0" y2="254" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+    <rect x="605" y="254" width="186" height="118" rx="12" fill="#0b1a30" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="698.0" y="282" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#22d3ee">ene 2025 – hoy</text>
+    <text x="698.0" y="306" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Desarrolladora</text>
+    <text x="698.0" y="325" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">de software freelance</text>
+    <text x="698.0" y="344" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">Automatización con</text>
+    <text x="698.0" y="363" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">n8n y apps web</text>
+    <circle cx="698.0" cy="220" r="9" fill="#06101f" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="698.0" cy="220" r="3.5" fill="#22d3ee"/>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.65s" dur="0.5s" fill="freeze"/>
+    <line x1="894.0" y1="186" x2="894.0" y2="211" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+    <rect x="801" y="68" width="186" height="118" rx="12" fill="#0b1a30" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="894.0" y="96" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#22d3ee">ene – abr 2026</text>
+    <text x="894.0" y="120" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Desarrolladora Python</text>
+    <text x="894.0" y="139" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">e IA (prácticas)</text>
+    <text x="894.0" y="158" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">UTSV</text>
+    <circle cx="894.0" cy="220" r="9" fill="#06101f" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="894.0" cy="220" r="3.5" fill="#22d3ee"/>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="2.00s" dur="0.5s" fill="freeze"/>
+    <line x1="1090.0" y1="229" x2="1090.0" y2="254" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+    <rect x="997" y="254" width="186" height="118" rx="12" fill="#0b1a30" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="1090.0" y="282" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#22d3ee">En curso · 2029</text>
+    <text x="1090.0" y="306" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="15" font-weight="700" fill="#f1f5f9">Licenciatura en TIC</text>
+    <text x="1090.0" y="325" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#94a3b8">UNRC, a distancia</text>
+    <circle cx="1090.0" cy="220" r="9" fill="#06101f" stroke="#22d3ee" stroke-width="3"/>
+    <circle cx="1090.0" cy="220" r="3.5" fill="#22d3ee"/>
+  </g>
+</svg>
