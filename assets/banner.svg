@@ -42,7 +42,6 @@
     <g stroke="#22d3ee" stroke-width="2" opacity="0.8">
       <path d="M-20 -34v-10M0 -34v-10M20 -34v-10M-20 34v10M0 34v10M20 34v10M-34 -20h-10M-34 0h-10M-34 20h-10M34 -20h10M34 0h10M34 20h10"/>
     </g>
-    <text x="0" y="7" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', 'Courier New', monospace" font-size="20" font-weight="700" fill="#67e8f9">py</text>
   </g>
 
   <!-- Texto -->
